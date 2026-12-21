@@ -30,6 +30,56 @@ body.modal-open{overflow:hidden}@media(max-width:560px){.order-modal{padding:27p
 @media(max-width:850px){.nav{height:76px;padding:0 20px}.navlinks{display:none}.menu{display:block}.navcta{padding:11px 15px;font-size:10px}.hero{grid-template-columns:1fr;padding:65px 7% 35px;min-height:unset}.hero-copy{max-width:650px}.hero-art{height:430px;margin-top:10px}.hero:before{width:390px;height:390px;right:5%;top:50%}.halo{width:300px;height:300px}.juice-bottle{transform:scale(.82) rotate(-7deg)}.orange{font-size:75px;left:0}.watermelon{font-size:78px}.pineapple{font-size:65px}.splash{width:350px;height:350px}.products{grid-template-columns:repeat(2,1fr)}.promise-inner{grid-template-columns:1fr;gap:35px}.section{padding:75px 6%}}
 @media(max-width:560px){.topline{font-size:9px}.brand img{width:82px}.navcta{font-size:9px;padding:10px 13px}.hero{padding-top:48px}h1{font-size:55px}.lead{font-size:14px}.hero-actions{flex-wrap:wrap}.hero-art{height:365px}.juice-bottle{transform:scale(.72) rotate(-7deg)}.halo{width:250px;height:250px}.splash{width:290px;height:290px}.orange{font-size:62px}.pineapple{font-size:55px}.watermelon{font-size:65px}.products{grid-template-columns:1fr}.product{min-height:365px}.promise-inner{padding:70px 7%}.promise-cards{gap:10px}.promise-card{padding:18px;min-height:130px}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* Ajustements visuels : direction artistique de la maquette Nelly's Juice */
+body{background:#fff8ef;color:#171313}
+.topline{display:none}
+.nav{max-width:1440px;height:82px}
+.brand img{width:150px;height:76px}
+.navlinks{gap:32px}
+.navlinks a{font-size:13px}
+.navcta{background:#d9091b}
+.hero{max-width:1440px;min-height:490px;padding-top:20px;padding-bottom:28px}
+.hero:before{right:2%;top:0;background:radial-gradient(circle,#ffe5c5 0,#fff0e2 54%,transparent 72%)}
+.eyebrow{font-size:16px;letter-spacing:.2em}
+h1{font-size:clamp(58px,6vw,82px);text-transform:uppercase;margin:16px 0}
+.hero h1 em{font-size:1.08em}
+.lead{font-size:17px;color:#171313;line-height:1.45}
+.hero-actions .btn{background:#d9091b}
+.hero-actions .btn.secondary{background:transparent;color:#171313;border:1.5px solid #171313}
+.hero-note{display:none}
+.marquee{background:#df071c;padding:15px 0}
+.section{padding:25px 4% 55px}
+.section-head{margin-bottom:26px}
+.section-head .kicker{font-size:14px;color:#321414}
+.section h2{font-size:clamp(36px,4vw,52px);margin:8px 0}
+.section-head p{display:none}
+.products{gap:18px}
+.product{min-height:365px;border-radius:24px;padding:20px;box-shadow:0 12px 24px #6b33121a}
+.product.orange-card{background:linear-gradient(145deg,#ffd08a,#f7a85c)}
+.product.pine-card{background:linear-gradient(145deg,#fff17a,#f8d84e)}
+.product.water-card{background:linear-gradient(145deg,#ffb2b5,#f28d9c)}
+.product .tag{display:none}
+.product-visual{height:220px}
+.product h3{font:800 22px 'DM Sans',sans-serif;text-align:center}
+.product-bottom{justify-content:center;flex-direction:column;gap:9px}
+.price{position:absolute;top:18px;right:18px;background:#d9091b;color:#fff;border-radius:30px;padding:9px 15px;font-size:16px}
+.order{background:#d9091b;padding:12px 23px}
+.promise{background:#fff8ef;color:#171313}
+.promise-inner{padding:35px 5%;display:block;text-align:center}
+.promise-inner>div:first-child .kicker,.promise-inner>div:first-child p,.promise-inner>div:first-child .btn{display:none}
+.promise h2{font-size:clamp(34px,4vw,48px);margin:0 0 25px}
+.promise-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.promise-card{border:0;border-right:1px solid #b9a59a;border-radius:0;background:transparent;min-height:100px;padding:12px}
+.promise-card b{color:#d9091b}
+.promise-card span{color:#171313;font-size:14px;font-weight:700}
+.order-section{background:#d9091b;color:white;padding:45px 6%}
+.order-section .kicker,.order-section p,.order-section h2{color:white}
+.order-section .btn{background:#fff;color:#bd0018}
+footer{background:#b90016}
+@media(max-width:850px){.hero{padding-top:35px}.section{padding:35px 5%}.promise-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.brand img{width:112px}.hero{padding-top:36px}.section h2{font-size:34px}.product{min-height:350px}.promise-cards{grid-template-columns:repeat(2,1fr)}}
+
 </style>
 </head>
 <body>
@@ -42,17 +92,16 @@ body.modal-open{overflow:hidden}@media(max-width:560px){.order-modal{padding:27p
 </header>
 <main>
 <section class="hero" id="accueil">
- <div class="hero-copy"><div class="eyebrow">Le naturel, sans détour</div><h1>Le vrai goût <em>du fruit.</em></h1><p class="lead">Des fruits, de la fraîcheur et rien de superflu. Découvrez nos jus pressés à la commande, sans sucre ajouté, préparés avec soin pour réveiller vos journées.</p><div class="hero-actions"><a class="btn" href="#jus">DÉCOUVRIR NOS JUS ↗</a><a class="btn secondary" href="#engagement">Notre promesse</a></div><div class="hero-note">✦ <span><strong>100 % naturel</strong> · Sans sucre ajouté · Frais du jour</span></div></div>
+ <div class="hero-copy"><div class="eyebrow">Nelly’s Juice</div><h1>Le vrai goût <em>du fruit.</em></h1><p class="lead">Des fruits, de la fraîcheur et rien de superflu. Nos jus pressés à la commande, sans sucre ajouté.</p><div class="hero-actions"><a class="btn" href="#jus">DÉCOUVRIR NOS JUS ↗</a><a class="btn secondary" href="#engagement">Notre promesse</a></div><div class="hero-note">✦ <span><strong>100 % naturel</strong> · Sans sucre ajouté · Frais du jour</span></div></div>
  <div class="hero-art" aria-label="Bouteille de jus d'orange entourée de fruits"><div class="halo"></div><div class="splash"></div><div class="fruit orange">🍊</div><div class="fruit pineapple">🍍</div><div class="fruit watermelon">🍉</div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div><div class="juice-bottle"><div class="bottle-label"><b>Nelly's</b><span>J U I C E</span><i></i></div></div></div>
 </section>
 <div class="marquee"><span>LE VRAI GOÛT DU FRUIT <i>✦</i> PRESSÉS À LA COMMANDE <i>✦</i> 100 % NATUREL <i>✦</i> SANS SUCRE AJOUTÉ <i>✦</i> LE VRAI GOÛT DU FRUIT <i>✦</i> PRESSÉS À LA COMMANDE <i>✦</i> 100 % NATUREL <i>✦</i></span></div>
-<section class="section" id="jus"><div class="section-head"><div class="kicker">La fraîcheur en bouteille</div><h2>Nos jus, vos favoris.</h2><p>Cinq recettes pleines de goût, préparées à la commande. Choisissez votre envie du jour et contactez-nous pour commander.</p></div>
+<section class="section" id="jus"><div class="section-head"><div class="kicker">La fraîcheur en bouteille</div><h2>Des saveurs naturelles<br>pour tous les goûts !</h2><p>Trois saveurs naturelles, préparées à la commande. Choisissez votre envie du jour et contactez-nous pour commander.</p></div>
 <div class="products">
  <article class="product orange-card"><span class="tag">L'incontournable</span><div class="product-visual"><span class="fruit-emoji left">🍊</span><div class="mini-bottle" style="background:linear-gradient(90deg,#d66a00,#ffad17,#e97800)"></div><span class="fruit-emoji right">🍊</span></div><h3>Jus d'orange</h3><div class="product-bottom"><span class="price">2 000 F</span><button class="order" onclick="order('Jus d’orange','2 000 F')">COMMANDER ↗</button></div></article>
  <article class="product pine-card"><span class="tag">Douceur tropicale</span><div class="product-visual"><span class="fruit-emoji left">🍍</span><div class="mini-bottle" style="background:linear-gradient(90deg,#d9a900,#ffe33d,#dca900)"></div><span class="fruit-emoji right">🫚</span></div><h3>Ananas & gingembre</h3><div class="product-bottom"><span class="price">2 000 F</span><button class="order" onclick="order('Ananas & gingembre','2 000 F')">COMMANDER ↗</button></div></article>
  <article class="product water-card"><span class="tag">Frais du jour</span><div class="product-visual"><span class="fruit-emoji left">🍉</span><div class="mini-bottle" style="background:linear-gradient(90deg,#c90022,#fa2440,#c60024)"></div><span class="fruit-emoji right">🍉</span></div><h3>Jus de pastèque</h3><div class="product-bottom"><span class="price">2 000 F</span><button class="order" onclick="order('Jus de pastèque','2 000 F')">COMMANDER ↗</button></div></article>
- <article class="product pure-card"><span class="tag">Simple & généreux</span><div class="product-visual"><span class="fruit-emoji left">🍍</span><div class="mini-bottle" style="background:linear-gradient(90deg,#d18a00,#ffd24b,#dc9900)"></div><span class="fruit-emoji right">🍍</span></div><h3>Pur ananas</h3><div class="product-bottom"><span class="price">1 500 F</span><button class="order" onclick="order('Pur ananas','1 500 F')">COMMANDER ↗</button></div></article>
- <article class="product carrot-card"><span class="tag">Le plein de caractère</span><div class="product-visual"><span class="fruit-emoji left">🥕</span><div class="mini-bottle" style="background:linear-gradient(90deg,#e77a00,#ffb13b,#d86600)"></div><span class="fruit-emoji right">🍋</span></div><h3>Carotte, citron & gingembre</h3><div class="product-bottom"><span class="price">2 000 F</span><button class="order" onclick="order('Carotte, citron & gingembre','2 000 F')">COMMANDER ↗</button></div></article>
+
 </div><p style="text-align:center;color:#888;font-size:12px;margin-top:28px">Formats disponibles : 250 ml ou 1 L · Prix du format 1 L sur demande.</p></section>
 <section class="promise" id="engagement"><div class="promise-inner"><div><div class="kicker">Notre engagement</div><h2>Le fruit. Rien de plus.</h2><p>Chez Nelly's Juice, nous croyons que les bons moments ont le goût des choses simples. Nos jus sont pressés à la commande, sans sucre ajouté, pour vous offrir une fraîcheur authentique à chaque bouteille.</p><a class="btn" href="#commande">GOÛTER LA DIFFÉRENCE ↗</a></div><div class="promise-cards"><div class="promise-card"><b>01</b><span>100 % naturel : le fruit au premier plan.</span></div><div class="promise-card"><b>02</b><span>Sans sucre ajouté : le goût naturel des fruits.</span></div><div class="promise-card"><b>03</b><span>Pressés à la commande : préparés pour vous.</span></div><div class="promise-card"><b>04</b><span>Livraison le jour même sur toute la ville.</span></div></div></div></section>
 <section class="order-section" id="commande"><div class="kicker">Une envie de fraîcheur ?</div><h2>Votre prochain jus est à un message.</h2><p>Contactez Nelly's Juice pour passer votre commande ou demander le tarif du format 1 litre.</p><button class="btn" type="button" onclick="openOrderForm()">COMMANDER SUR WHATSAPP ↗</button><p style="font-weight:800;color:#222;margin-top:24px">+229 01 62 32 65 97</p><p style="font-size:11px">Livraison le jour même sur toute la ville.</p></section>
